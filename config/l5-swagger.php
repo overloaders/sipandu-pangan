@@ -66,9 +66,7 @@ return [
              */
             'middleware' => [
                 'api' => [],
-                'asset' => [
-                    \App\Http\Middleware\SwaggerAssetCacheHeaders::class,
-                ],
+                'asset' => [],
                 'docs' => [],
                 'oauth2_callback' => [],
             ],

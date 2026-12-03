@@ -1,13 +1,8 @@
 # SIDUMA PANGAN
 
-[![CI](https://github.com/overloaders/sipandu-pangan/actions/workflows/ci.yml/badge.svg)](https://github.com/overloaders/sipandu-pangan/actions/workflows/ci.yml)
-
 Sistem informasi terpadu untuk pengelolaan program ketahanan pangan di lingkungan pemasyarakatan. Mencakup pendataan WBP, blok & kamar hunian, program pangan, pertanian, peternakan, perikanan, inventaris, distribusi, keuangan, pelatihan, hingga pelaporan dan analitik — tersedia sebagai **panel web (AdminLTE 3)** dan **REST API v1 (Sanctum)**.
 
 Dibangun dengan **Laravel 13** + **AdminLTE 3**.
-
-> 👨‍💻 **Pengembang:** KerangRendang — <overload.xp@gmail.com>
-> 📘 **Manual Book pengguna:** tersedia di `/manual` (juga tertaut dari halaman login).
 
 ## ✨ Fitur Utama
 
@@ -282,31 +277,6 @@ php artisan storage:link
 
 ---
 
-## 👨‍💻 Pengembang
-
-| | |
-|---|---|
-| **Nama** | KerangRendang |
-| **Email** | [overload.xp@gmail.com](mailto:overload.xp@gmail.com) |
-| **GitHub** | [@overloaders](https://github.com/overloaders) |
-| **Repositori** | [overloaders/sipandu-pangan](https://github.com/overloaders/sipandu-pangan) |
-
-Aplikasi ini dikembangkan dan dipelihara oleh **KerangRendang**. Untuk pertanyaan teknis,
-permintaan fitur, atau laporan bug, silakan hubungi email di atas atau buka
-[issue di repositori](https://github.com/overloaders/sipandu-pangan/issues).
-
-### 📘 Manual Book Pengguna
-
-Panduan penggunaan lengkap (login, dashboard, seluruh modul, alur status, laporan, API, dan
-troubleshooting) tersedia sebagai halaman publik di **`/manual`** dan dapat dibuka langsung dari
-halaman login tanpa perlu masuk. Isinya dilengkapi 43 screenshot antarmuka aplikasi
-(1280x800, diambil dari aplikasi yang berjalan).
-
-Versi PDF (A4, 51 halaman, ±3,5 MB) dapat diunduh langsung dari halaman login (**Unduh PDF**)
-atau dari berkas statis [`public/manual-assets/SIDUMA-PANGAN-Manual-Book.pdf`](public/manual-assets/SIDUMA-PANGAN-Manual-Book.pdf).
-
----
-
 ## 📚 Teknologi
 
 - **Backend:** Laravel 13 (`laravel/framework` v13.24), PHP 8.3
@@ -318,3 +288,17 @@ atau dari berkas statis [`public/manual-assets/SIDUMA-PANGAN-Manual-Book.pdf`](p
 - **Database:** MySQL / MariaDB
 - **PDF:** DomPDF / barryvdh/laravel-dompdf
 - **Audit:** spatie/laravel-activitylog
+
+---
+
+## ☕ Dukungan
+
+Jika aplikasi ini bermanfaat, Anda dapat mendukung saya melalui:
+
+<a href="https://saweria.co/overloaders" target="_blank">
+  <img src="https://img.shields.io/badge/Support%20Me-Saweria-FF6600?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Saweria">
+</a>
+
+**https://saweria.co/overloaders**
+
+Setiap dukungan sangat berarti untuk pengembangan fitur-fitur selanjutnya. Terima kasih! 🙏
